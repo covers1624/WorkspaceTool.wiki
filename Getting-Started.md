@@ -49,7 +49,9 @@ modules:
  - 'Mod 5'
 
 workspace:
- type: 'intellij' # Currently only Intellij is supported.
- runs:
-   # ... See the Configuring Runs wiki section.
+  type: 'intellij' # Currently only Intellij is supported.
+  # libraryLinkingMode: 'USE_HARD_LINKS' # Optional, See Advanced Configuration.
+  compilerHeapMemory: 2048 # Kinda Optional. Intellij by default uses quite a small amount of heap for the compiler, this can sometimes not be enough, depends on the workspace size.
+  runs:
+    # ... See the Configuring Runs wiki section.
 ```
