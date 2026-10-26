@@ -18,7 +18,7 @@ Use `neoforge:1.21.10` as the framework.
 
 WorkspaceTool 0.5 has incredibly limited support for legacy versions. This may be expanded in the future for preservation reasons, but will not be actively developed.
 
-- `neoforge_legacy:1.20.1` - NeoForge and MinecraftForge for 1.20.1. This has NOT been tested on 1.20.4, it _may_ work.
+- `neoforge_legacy:1.20.1` - NeoForge and MinecraftForge for 1.20.1. This has NOT been tested on 1.20.4, it _may_ work. (Exists because KingLemming asked me to <3)
 
 If you need support for older environments, back to 1.12.2, you may use WorkspaceTool 0.4, however, its an entirely different application, please speak to me on Discord if you want assistance with this.
 
