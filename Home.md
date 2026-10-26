@@ -7,6 +7,8 @@ Wstool provides the ability to stitch unmodifed Minecraft Mod 'Userdev' projects
 
 This provides you with a complete 'base edit' workspace, you are free to edit, format, alter vanilla and Neo/Forge code, these changes are obviously not shipped. But can provide very powerful debugging and reverse enginerring experience when working on complex features, new additions, or fixing bugs.
 
+Your mods do not need to be altered, any mods which depend on eachother will have their Maven dependencies replaced with Module dependencies in the built workspace.
+
 ## How??
 Well, a lot of Gradle tooling black magic. Wstool effectively implements the same Gradle import features as Intellij, but probably more buggy and incomplete.
 
