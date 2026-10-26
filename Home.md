@@ -9,7 +9,7 @@ This provides you with a complete 'base edit' workspace, you are free to edit, f
 
 Your mods do not need to be altered, any mods which depend on eachother will have their Maven dependencies replaced with Module dependencies in the built workspace.
 
-WorkspaceTool is able to import _any_ userdev Neo/Forge project into _any_ workspace. You DO NOT need to update Gradle or any mod development plugins in order to import for porting. Just update the Neo/Forge version you are targetting and think about Gradle after your mod is compiling.
+WorkspaceTool is able to import _any_ userdev Neo/Forge project into _any_ workspace. You DO NOT need to update Gradle or any mod development plugins in order to import for porting. Just update the Neo/Forge version you are targetting and think about Gradle after your mod is compiling. As long as your Gradle setup is functional for the old version, WorkspaceTool can import it.
 
 ## How??
 Well, a lot of Gradle tooling black magic. Wstool effectively implements the same Gradle import features as Intellij, but probably more buggy and incomplete.
